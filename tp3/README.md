@@ -1,4 +1,4 @@
-# SGI 2021/2022 - Project 1
+# SGI 2021/2022 - Project 3
 
 # Group T2G2
 
